@@ -19,9 +19,9 @@
      - restarting processes
      - Stateful UI
      - Caching paradox resolved
-   [] Context Guide (@taras) https://github.com/thefrontside/effection/pull/905
+   - Context Guide (@taras) https://github.com/thefrontside/effection/pull/905
 1. static caching of website
-   [] hosting our own TypeScript documentation (@taras)
+   - hosting our own TypeScript documentation (@taras)
 1. Content
   - Explaining the Effection logo
 1. Features
@@ -30,9 +30,9 @@
   - benchmarks for v3
 
 Next:
-  - [] context guide: @taras
-  - [] pair for an hour on v4 (@Eric, @cowboyd)
-  - [] come up with one killer idea(@all)
-  - [] pair on a daemon manager (@cowboyd, @Jacob)
+  - context guide: @taras
+  - pair for an hour on v4 (@Eric, @cowboyd)
+  - come up with one killer idea(@all)
+  - pair on a daemon manager (@cowboyd, @Jacob)
    
     
